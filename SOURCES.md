@@ -11,8 +11,8 @@ direct public reports before inclusion.
 2. Earth / Space — Europa Clipper Earth flyby
    NASA's Europa Clipper flew past Earth on 3 December 2026 for a gravity
    assist and is bound for the Jupiter system in 2030 to study Europa.
-   https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/
-   https://apnews.com/article/nasa-europa-clipper-flyby-jupiter-33476f10ab30449e6bba85449be33cf1
+   https://science.nasa.gov/mission/europa-clipper/mission-timeline/
+   https://apnews.com/article/33476f10ab30449e6bba85449be33cf1
 
 3. New Delhi, India — Parliament passes women's quota bills
    India's Parliament passed women's representation bills on 3 December
